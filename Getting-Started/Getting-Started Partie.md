@@ -218,6 +218,13 @@ Forbidden: 403 Forbidden
 GatewayError: 502 Bad Gateway
 Timeout: 504 Gateway Timeout
 
+## What to do next?
+
+Check out installing the Expo system for Validation, and Mise system for Database ORM integration!
+
+1. [Validation with Expo](Getting-Started-Expo)
+2. [Database access with Mise](Getting-Started-Mise)
+
 ## Further Reading
 
 See the [Partie guide](Partie-Index) for request binding, services, providers, Parties, and policies. The [Example project](https://github.com/SteffenBlake/Brigade.NET/tree/main/Example) shows handlers with application services and route policies.

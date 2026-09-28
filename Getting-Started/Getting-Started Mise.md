@@ -229,6 +229,12 @@ Result<IReadOnlyList<CourseSearchResult>> result =
 
 The reader opens the connection when needed. A supplied connection remains caller-owned, so dispose it after the reader.
 
+## What to do next?
+
+Check out installing the Expo system for Validation!
+
+[Validation with Expo](Getting-Started-Expo)
+
 ## Further Reading
 
 See the [Mise guide](Mise-Index) for aliases, relationships, joins, paging, INSERT and DELETE commands, and returned rows. The repository's [PostgreSQL query handler](https://github.com/SteffenBlake/Brigade.NET/blob/main/Example/Domain/Accounts/SearchPostgreSqlV1/AccountSearchPostgreSqlV1Handler.cs) shows a reader provided through Partie.
