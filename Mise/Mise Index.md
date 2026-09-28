@@ -7,4 +7,4 @@ Mise builds parameterized SQL and maps database rows to application types. It su
 - Reader and writer APIs, returned rows, transactions, and resource ownership.
 - Dialect-specific SQL features and generator diagnostics.
 
-Begin with [Database access with Mise](../Getting-Started/Mise).
+Begin with [Database access with Mise](Getting-Started-Mise).

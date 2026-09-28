@@ -35,7 +35,7 @@ public static partial class ApiRoutes
 
 Use individual Parties when a route needs only one behavior or a different order. For behavior shared by your own routes, define a record bundle whose primary constructor lists the Providers, Parties, or nested bundles in the order they should run. The compiler generates an attribute with the record’s name; use it on a route or group.
 
-Begin with [CQRS routing with Partie](../Getting-Started/Partie), then add [Expo validation](../Getting-Started/Expo) or [Mise database access](../Getting-Started/Mise) as needed.
+Begin with [CQRS routing with Partie](Getting-Started-Partie), then add [Expo validation](Getting-Started-Expo) or [Mise database access](Getting-Started-Mise) as needed.
 
 ## Topics
 

@@ -117,4 +117,4 @@ if (!payload.TryValidate(out var errors))
 
 ## Further Reading
 
-See the [Expo guide](../Expo/Index) for custom rules, generated property comparisons and regex rules, collections, nested validation, and error metadata. The repository’s [example request](https://github.com/SteffenBlake/Brigade.NET/blob/main/Example/Domain/Orders/ValidateV1/OrderValidateV1Cmd.cs) shows Expo and Partie binding attributes on the same request model.
+See the [Expo guide](Expo-Index) for custom rules, generated property comparisons and regex rules, collections, nested validation, and error metadata. The repository’s [example request](https://github.com/SteffenBlake/Brigade.NET/blob/main/Example/Domain/Orders/ValidateV1/OrderValidateV1Cmd.cs) shows Expo and Partie binding attributes on the same request model.

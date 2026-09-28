@@ -7,4 +7,4 @@ Expo checks model rules and reports each invalid property with a JSON Pointer. M
 - Generated property comparisons and regex rules.
 - Nested validation, enumerable items, error metadata, and OpenAPI integration.
 
-Begin with [Validation with Expo](../Getting-Started/Expo).
+Begin with [Validation with Expo](Getting-Started-Expo).

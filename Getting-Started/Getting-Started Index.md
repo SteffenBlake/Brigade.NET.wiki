@@ -1,5 +1,5 @@
 # Getting started
 
-1. [CQRS routing with Partie](Partie)
-2. [Validation with Expo](Expo)
-3. [Database access with Mise](Mise)
+1. [CQRS routing with Partie](Getting-Started-Partie)
+2. [Validation with Expo](Getting-Started-Expo)
+3. [Database access with Mise](Getting-Started-Mise)

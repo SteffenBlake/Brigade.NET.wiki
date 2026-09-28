@@ -2,7 +2,7 @@
 
 Mise builds parameterized SQL, executes queries and commands, and maps database rows to C# types. Use its database engines to generate table references and row mapping.
 
-> It is highly recommended that you set up [Partie](Partie) first if you want readers, writers, and database transactions provided to your handlers.
+> It is highly recommended that you set up [Partie](Getting-Started-Partie) first if you want readers, writers, and database transactions provided to your handlers.
 
 ## Setting up
 
@@ -55,7 +55,7 @@ dotnet add package Brigade.Net.Partie.Extensions.Mise.PostgreSQL
 
 ## Integrating with ASP.NET Core
 
-Set up [Partie's ASP.NET Core integration](Partie#integrating-with-aspnet-core-framework) to bind HTTP requests and register your routes.
+Set up [Partie's ASP.NET Core integration](Getting-Started-Partie#integrating-with-aspnet-core-framework) to bind HTTP requests and register your routes.
 
 ### Configure the connection string
 
@@ -231,4 +231,4 @@ The reader opens the connection when needed. A supplied connection remains calle
 
 ## Further Reading
 
-See the [Mise guide](../Mise/Index) for aliases, relationships, joins, paging, INSERT and DELETE commands, and returned rows. The repository's [PostgreSQL query handler](https://github.com/SteffenBlake/Brigade.NET/blob/main/Example/Domain/Accounts/SearchPostgreSqlV1/AccountSearchPostgreSqlV1Handler.cs) shows a reader provided through Partie.
+See the [Mise guide](Mise-Index) for aliases, relationships, joins, paging, INSERT and DELETE commands, and returned rows. The repository's [PostgreSQL query handler](https://github.com/SteffenBlake/Brigade.NET/blob/main/Example/Domain/Accounts/SearchPostgreSqlV1/AccountSearchPostgreSqlV1Handler.cs) shows a reader provided through Partie.

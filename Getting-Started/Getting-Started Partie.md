@@ -220,4 +220,4 @@ Timeout: 504 Gateway Timeout
 
 ## Further Reading
 
-See the [Partie guide](../Partie/Index) for request binding, services, providers, Parties, and policies. The [Example project](https://github.com/SteffenBlake/Brigade.NET/tree/main/Example) shows handlers with application services and route policies.
+See the [Partie guide](Partie-Index) for request binding, services, providers, Parties, and policies. The [Example project](https://github.com/SteffenBlake/Brigade.NET/tree/main/Example) shows handlers with application services and route policies.
