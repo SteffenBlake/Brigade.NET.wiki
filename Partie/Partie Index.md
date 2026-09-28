@@ -1,45 +1,25 @@
 # Partie guide
 
-Partie connects typed handlers to routes and binds request data to application types. Providers and Parties add values and shared behavior to handlers.
+Partie connects typed query and command handlers to application operations. Requests carry input, contexts supply dependencies, and Providers and Parties add values and shared behavior around handlers.
 
-## Start with bundles
+## Requests and handlers
 
-Use built-in bundles before registering their Parties individually:
+- [Requests](Partie-Requests): define query and command input.
+- [Handlers](Partie-Handlers): implement operations, choose result types, and pass cancellation to services.
+- [Contexts](Partie-Contexts): receive services, provided values, earlier values, and registration parameters.
 
-1. Add `[PartieSystemBundle]` to the root route group for HTTP result mapping and command unit-of-work handling.
-2. If the API uses Expo, add `[ExpoSystemBundle]` after it to validate requests.
-3. Add the database bundle to each route group that uses that database. For PostgreSQL, use `[MisePostgreSqlBundle("ConnectionName")]`; it provides the named connection, query readers, and command writers with transactions.
-4. Add individual Parties only when a route needs a custom scope or order. Do not register a Party already included in an enclosing bundle a second time.
+## Shared behavior
 
-```csharp
-using Brigade.Net.Partie;
-using Brigade.Net.Partie.Engines.AspNetCore;
-using Brigade.Net.Partie.Extensions.Expo;
-using Brigade.Net.Partie.Extensions.Mise.PostgreSQL;
-using PartieSystemBundleAttribute = Brigade.Net.Partie.AspNetCore.PartieSystemBundleAttribute;
+- [Providers](Partie-Providers): create values on demand and share them within an invocation.
+- [Parties](Partie-Parties): run ordered steps, stop an operation early, and wrap downstream work.
+- [Generic matching](Partie-Generic-Matching): apply reusable behavior to selected request and result types.
+- [Bundles](Partie-Bundles): register related steps together and forward configuration.
 
-[BrigadeGroup("/api/v1")]
-[PartieSystemBundle]
-[ExpoSystemBundle]
-public static partial class ApiRoutes
-{
-    [BrigadeGroup("/courses")]
-    [MisePostgreSqlBundle("CourseDatabase")]
-    private static partial class Courses
-    {
-        [CourseSearchHandlerRoute.Get]
-        public static partial void Search();
-    }
-}
-```
+## Outcomes
 
-Use individual Parties when a route needs only one behavior or a different order. For behavior shared by your own routes, define a record bundle whose primary constructor lists the Providers, Parties, or nested bundles in the order they should run. The compiler generates an attribute with the record’s name; use it on a route or group.
+- [Results](Partie-Results): return values and failures, inspect cases, and transform results.
+- [Unit of work](Partie-Unit-of-Work): commit and roll back command resources.
 
-Begin with [CQRS routing with Partie](Getting-Started-Partie), then add [Expo validation](Getting-Started-Expo) or [Mise database access](Getting-Started-Mise) as needed.
+## Framework integrations
 
-## Topics
-
-- Request types and binding from paths, query parameters, metadata, JSON, and forms.
-- Handler contexts and `[Inject]`, `[Provide]`, `[Decorate]`, and `[Parameter]` values.
-- Providers, ordered Parties, route groups, and route policies.
-- Generated route attributes, HTTP result mapping, and unit of work.
+See [ASP.NET Core](AspNetCore-Index) for HTTP binding, routes, policies, response mapping, and integration bundles. Start with [CQRS routing with Partie](Getting-Started-Partie) for package installation and your first endpoint.
